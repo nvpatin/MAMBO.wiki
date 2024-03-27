@@ -10,7 +10,7 @@ System: JAGS, gdal, cmake
 
 R: rjags, udunits2, sf, car, swfscMisc
 
-2. Option 2: Docker
+Option 2: Docker
 
 To run MAMBO inside a Docker container:
 
