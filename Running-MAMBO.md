@@ -1,6 +1,6 @@
 Welcome to the MAMBO wiki!
 
-MAMBO is an R package that relies on several dependencies. These can be installed natively on your system and we provide the list below. Alternatively, you can use the Docker container. Instructions for both options are provided below. We highly recommend using Docker to avoid issues with dependencies!
+MAMBO is an R package that relies on several dependencies. These can be installed natively on your system. Alternatively, you can use the Docker container. Instructions for both options are provided below. We highly recommend using Docker to avoid issues with dependencies!
 
 Option 1: Native installation
  
@@ -28,4 +28,6 @@ docker run --rm -it -e PASSWORD=password -p 8787:8787 \
 -v $HOME:/mambo mambo:0.1.0
 ```
 
-The -v (volume) flag above allows you to mount a local file system volume (in this case your home directory) to read/write from your container. Note that symbolic links in a mounted volume will not work.
+5. Open a browser tab and enter 'localhost:8787'. This should take you to a login page for RStudio. Enter 'rstudio' for the username and 'password' for the password.
+
+6. Once in RStudio, you can run MAMBO the same way as you would natively on your system. Start by loading library(mambo)!
