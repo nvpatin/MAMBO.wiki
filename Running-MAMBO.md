@@ -23,7 +23,7 @@ To run MAMBO inside a Docker container:
 4. Run the Docker image (command below).
 
 ```
-docker pull aomlomics/MAMBO
+docker pull aomlomics/MAMBO # change this once we have it in Dockerhub
 docker run --rm -it -e PASSWORD=password -p 8787:8787 \
 -v $HOME:/mambo mambo:0.1.0
 ```
