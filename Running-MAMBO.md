@@ -1,14 +1,32 @@
 Welcome to the MAMBO wiki!
 
+## Installation
+
 MAMBO is an R package that relies on several dependencies. These can be installed natively on your system. Alternatively, you can use the Docker container. Instructions for both options are provided below. We highly recommend using Docker to avoid issues with dependencies!
 
 Option 1: Native installation
  
-MAMBO has both system-wide and R-library dependencies.
+MAMBO has both system-wide and R-library dependencies. 
 
-System: JAGS, gdal, cmake
+System-wide dependencies: 
 
-R: rjags, udunits2, sf, car, swfscMisc
+1. JAGS: manually download JAGS from https://sourceforge.net/projects/mcmc-jags/ and run the package installer
+
+2. udunits: on Mac OS, run "brew install udunits"
+
+3. gdal: on Mac OS, run "brew install gdal"
+
+4. cmake: on Mac OS, run "brew install cmake"
+
+R dependencies:
+
+1. rjags: install.packages("rjags")
+
+2. udunits2, sf, car, swfscMisc
+
+3. devtools
+
+3. mambo: devtools::install_github('nvpatin/mambo/mambo')
 
 Option 2: Docker
 
@@ -31,3 +49,5 @@ docker run --rm -it -e PASSWORD=password -p 8787:8787 \
 5. Open a browser tab and enter 'localhost:8787'. This should take you to a login page for RStudio. Enter 'rstudio' for the username and 'password' for the password.
 
 6. Once in RStudio, you can run MAMBO the same way as you would natively on your system. Start by loading library(mambo)!
+
+## 2. Running MAMBO
