@@ -60,8 +60,6 @@ library(mambo)
 
 Run the full mambo function
 ```
-# Run the mambo function
-# There should be an example of this in the tutorial!
 res.CCE <- mambo(
   resp.label = '18s',
   resp.counts = counts.18s,
