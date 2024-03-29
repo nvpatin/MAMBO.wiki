@@ -1,6 +1,6 @@
 Welcome to the MAMBO wiki!
 
-## Installation
+## 1. Installation
 
 MAMBO is an R package that relies on several dependencies. These can be installed natively on your system. Alternatively, you can use the Docker container. Instructions for both options are provided below. We highly recommend using Docker to avoid issues with dependencies!
 
@@ -51,3 +51,29 @@ docker run --rm -it -e PASSWORD=password -p 8787:8787 \
 6. Once in RStudio, you can run MAMBO the same way as you would natively on your system. Start by loading library(mambo)!
 
 ## 2. Running MAMBO
+
+In R or RStudio, import the mambo library
+ 
+```
+library(mambo)
+```
+
+Run the full mambo function
+```
+# Run the mambo function
+# There should be an example of this in the tutorial!
+res.CCE <- mambo(
+  resp.label = '18s',
+  resp.counts = counts.18s,
+  pred.label = '16s',
+  pred.counts = counts.16s,
+  nrep=10,
+  chains=3,
+  adapt=100,
+  burnin=1000,
+  total.samples=1000,
+  thin=1,
+  run.label="mambo",
+  output.log=TRUE
+)
+```
